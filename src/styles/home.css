@@ -199,6 +199,11 @@
 .cta__grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: end; }
 .cta .h1 { max-width: 9em; margin: 22px 0 26px; }
 .cta__lead { max-width: 28em; margin-bottom: 40px; }
+.cta__acoes { display: flex; flex-wrap: wrap; gap: 16px; }
+.trilha { display: block; margin-bottom: 18px; font-size: .75rem; letter-spacing: .08em; color: var(--ink-3); }
+.trilha a { color: inherit; }
+.trilha a:hover { color: var(--ink); }
+.veja { display: flex; flex-wrap: wrap; gap: 14px 32px; margin-top: 22px; }
 .cta__side { display: grid; gap: 18px; font-family: var(--font-mono); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); text-align: right; }
 .cta__side strong { display: block; color: var(--ink); font-weight: 500; }
 
