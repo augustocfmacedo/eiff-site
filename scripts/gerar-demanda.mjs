@@ -165,7 +165,47 @@ const PAGINAS = [
     ],
     cases: ['logistico', 'skyfit', 'panobianco'],
   },
+  {
+    slug: 'galpao-metalico-aparecida-de-goiania',
+    title: 'Galpão metálico em Aparecida de Goiânia: logístico e industrial | EIFF',
+    description: 'Galpões metálicos em Aparecida de Goiânia com engenharia, fabricação e montagem pela EIFF. Complexo logístico de 3.600 m² executado na cidade, com fábrica na GO-080, em Goiânia.',
+    eyebrow: 'Aparecida de Goiânia',
+    h1: 'Galpão metálico em Aparecida de Goiânia, por quem já construiu na cidade.',
+    lead: 'A EIFF executou em Aparecida de Goiânia um complexo de três galpões logísticos com 3.600 m². Engenharia, fabricação e montagem ficam na mesma empresa, com fábrica na Rodovia GO-080, em Goiânia.',
+    aside: [['Obra na cidade', '3 galpões · 3.600 m²'], ['Pé-direito executado', '12 m'], ['Fábrica', 'Rodovia GO-080, km 8 · Goiânia']],
+    foto: { arquivo: 'foto-galpao-aereo', alt: 'Complexo logístico construído pela EIFF em Aparecida de Goiânia', cap: 'Complexo logístico · Aparecida de Goiânia' },
+    entregas: [
+      ['Galpão logístico', 'Centros de distribuição e armazéns com grandes vãos, pé-direito alto e piso para operação pesada.'],
+      ['Galpão industrial', 'Plantas, ampliações e áreas produtivas dimensionadas pela operação real.'],
+      ['Projeto estrutural', 'Concepção, cálculo, modelagem e detalhamento de cada peça e ligação.'],
+      ['Fabricação em Goiânia', 'Seis estações na fábrica da GO-080, com rastreabilidade por corrida do aço e inspeção por estação.'],
+      ['Montagem parafusada', 'Sem solda em campo, com expedição na sequência de montagem.'],
+      ['Fundação, piso e fechamento', 'Conforme o contrato: fundações, piso industrial, cobertura e fechamentos.'],
+    ],
+    comoTitulo: 'Três galpões em Aparecida de Goiânia, tratados como um só sistema.',
+    comoTexto: ['O complexo logístico de Aparecida de Goiânia tem 3.600 m², pé-direito de 12 m, vãos de até 32 m e piso para 7 t/m², com fechamento metálico e isotérmico e cobertura PIR.', 'O mesmo modelo estrutural alimentou fabricação, logística e montagem. Para uma obra nova na cidade, a fábrica em Goiânia mantém a logística curta e permite acompanhar a produção de perto.'],
+    spec: [['Obra de referência', 'Complexo logístico · 3.600 m²'], ['Vãos', 'até 32 m executado'], ['Piso', '7 t/m²']],
+    stats: [['3600', 'm²', 'Executados em Aparecida de Goiânia', '3 galpões logísticos'], ['32', 'm', 'Vão executado sem pilares internos', 'Complexo logístico'], ['12', 'm', 'Pé-direito livre', 'Para porta-paletes e empilhadeiras']],
+    faq: [
+      ['A EIFF já construiu galpão em Aparecida de Goiânia?', 'Sim. A EIFF executou na cidade um complexo de três galpões logísticos com 3.600 m², pé-direito de 12 m, vãos de até 32 m e piso para 7 t/m².'],
+      ['Onde fica a fábrica que atende Aparecida de Goiânia?', 'Na Rodovia GO-080, km 8, em Goiânia. Clientes podem visitar a fabricação durante a produção da estrutura.'],
+      ['Vocês fazem o projeto do galpão ou só a estrutura?', 'As duas formas. A EIFF entrega concepção, cálculo, detalhamento, fabricação e montagem, e, conforme o contrato, fundações, piso, cobertura e fechamentos.'],
+      ['Como pedir um estudo para um galpão em Aparecida de Goiânia?', 'Pelo simulador de galpão ou pelo formulário "Iniciar um projeto", informando uso, área aproximada, cidade e prazo. A EIFF responde com estudo preliminar.'],
+    ],
+    cases: ['logistico', 'painelizada', 'skyfit'],
+  },
 ]
+
+/** Dados estruturados de serviço e rótulo curto (trilha e "veja também") de cada página. */
+const SERVICOS = {
+  'galpao-metalico-industrial': { rotulo: 'Galpão metálico industrial', name: 'Construção de galpão metálico industrial', serviceType: 'Construção de galpão metálico industrial', description: 'Projeto, fabricação e montagem de galpões metálicos industriais com engenharia própria e fábrica em Goiânia. Pontes rolantes, mezaninos e cargas de processo no modelo estrutural desde a concepção.' },
+  'galpao-logistico': { rotulo: 'Galpão logístico', name: 'Construção de galpão logístico', serviceType: 'Construção de galpão logístico e centro de distribuição', description: 'Centros de distribuição, armazéns e hubs em estrutura metálica, com grandes vãos livres, pé-direito alto e piso para operação pesada.' },
+  'construcao-de-academias': { rotulo: 'Academias e lojas', name: 'Construção de academias e lojas em estrutura metálica', serviceType: 'Construção de edificação comercial em estrutura metálica', description: 'Academias, lojas e operações de varejo em estrutura metálica industrializada, com fechamento completo e prazo curto.' },
+  'coberturas-e-mezaninos': { rotulo: 'Coberturas e mezaninos', name: 'Coberturas metálicas e mezaninos', serviceType: 'Cobertura metálica e mezanino', description: 'Coberturas, marquises, mezaninos e passarelas em estrutura metálica, da concepção à montagem parafusada em campo.' },
+  'estrutura-metalica-goiania': { rotulo: 'Estrutura metálica em Goiânia', name: 'Estrutura metálica em Goiânia', serviceType: 'Fabricação e montagem de estrutura metálica', description: 'Fabricação e montagem de estruturas metálicas com fábrica em Goiânia: corte, furação, montagem, solda, pintura e expedição com rastreabilidade por peça.' },
+  'galpao-metalico-aparecida-de-goiania': { rotulo: 'Galpão metálico em Aparecida de Goiânia', name: 'Galpão metálico em Aparecida de Goiânia', serviceType: 'Construção de galpão metálico', description: 'Projeto, fabricação e montagem de galpões metálicos logísticos e industriais em Aparecida de Goiânia, com fábrica em Goiânia.', cidade: 'Aparecida de Goiânia' },
+}
+const ORG = 'https://eiff.com.br/#organizacao'
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 const cardCase = (id, i) => { const c = CASES[id]; return `          <a class="case" href="${c.href}" data-cursor="Ver" data-reveal${i ? ` data-reveal-delay=".${i}"` : ''}>
@@ -175,6 +215,14 @@ const cardCase = (id, i) => { const c = CASES[id]; return `          <a class="c
 
 for (const p of PAGINAS) {
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
+  const s = SERVICOS[p.slug]
+  if (!s) throw new Error('Sem dados de serviço para ' + p.slug)
+  const url = `https://eiff.com.br/${p.slug}/`
+  const servicoLd = { '@context': 'https://schema.org', '@type': 'Service', name: s.name, serviceType: s.serviceType, description: s.description, url,
+    provider: { '@type': 'GeneralContractor', '@id': ORG, name: 'EIFF', url: 'https://eiff.com.br', address: { '@type': 'PostalAddress', streetAddress: 'Rodovia GO-080, km 8', addressLocality: 'Goiânia', addressRegion: 'GO', addressCountry: 'BR' } },
+    areaServed: s.cidade ? { '@type': 'City', name: s.cidade } : { '@type': 'Country', name: 'Brasil' } }
+  const trilhaLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Início', 'https://eiff.com.br/'], ['Soluções', 'https://eiff.com.br/solucoes/'], [s.rotulo, url]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) }
+  const outras = PAGINAS.filter((o) => o.slug !== p.slug)
   const html = `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -186,6 +234,8 @@ for (const p of PAGINAS) {
   <meta property="og:description" content="${esc(p.description)}">
   <meta property="og:url" content="https://eiff.com.br/${p.slug}/">
   <script type="application/ld+json">${JSON.stringify(faqLd)}</script>
+  <script type="application/ld+json">${JSON.stringify(servicoLd)}</script>
+  <script type="application/ld+json">${JSON.stringify(trilhaLd)}</script>
   <script type="module" src="/src/page.ts"></script>
 </head>
 <body data-page="solucoes">
@@ -197,12 +247,13 @@ for (const p of PAGINAS) {
       <div class="wrap">
         <div class="page-hero__grid">
           <div>
+            <nav class="trilha mono" aria-label="Você está em" data-reveal><a href="/">Início</a> / <a href="/solucoes/">Soluções</a> / <span aria-current="page">${s.rotulo}</span></nav>
             <span class="eyebrow" data-reveal>${p.eyebrow}</span>
             <h1 class="h1" data-split>${p.h1}</h1>
             <p class="lead" data-reveal>${p.lead}</p>
             <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap" data-reveal>
               <a class="btn btn--primary" href="/contato/" data-magnetic><span>Iniciar um projeto</span><svg class="btn__arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 12 12 2M4 2h8v8"/></svg></a>
-              <a class="btn" href="/projetos/" data-magnetic><span>Ver projetos executados</span></a>
+              <a class="btn" href="/simular-galpao/" data-magnetic><span>Simular um galpão</span></a>
             </div>
           </div>
           <div class="page-hero__aside" data-reveal>
@@ -268,6 +319,15 @@ ${p.faq.map(([q, a], i) => `          <div class="list-rows__item" data-reveal><
         <div class="proj__grid">
 ${p.cases.map(cardCase).join('\n')}
         </div>
+      </div>
+    </section>
+
+    <section class="section section--s">
+      <div class="wrap">
+        <span class="eyebrow" data-reveal>Veja também</span>
+        <nav class="veja" aria-label="Outras soluções" data-reveal>
+${outras.map((o) => `          <a class="link-arrow" href="/${o.slug}/">${SERVICOS[o.slug].rotulo} ${SETA}</a>`).join('\n')}
+        </nav>
       </div>
     </section>
 
